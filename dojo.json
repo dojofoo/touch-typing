@@ -3,7 +3,7 @@
   "name": "touch-typing",
   "title": "Touch typing",
   "author": "dojofoo/monkeytype",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Build from individual fingers to short messages, then try typing a story by feel.",
   "lessons": "chapters",
   "language": "English",
